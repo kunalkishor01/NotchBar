@@ -4,6 +4,8 @@ A free, open-source **Dynamic Island for the MacBook notch** — a lightweight a
 
 Hover (or press **⌥ Space**) and the notch expands into a card with everything you reach for during the day.
 
+![NotchBar](docs/hero.png)
+
 ## Features
 
 | Tab | What you get |
@@ -18,6 +20,14 @@ Hover (or press **⌥ Space**) and the notch expands into a card with everything
 Also: screenshot button, global **⌥ Space** shortcut, launch at login, Settings window to hide tabs you don't use, and a menu-bar icon for quitting. No Dock icon.
 
 Now-playing data comes from macOS MediaRemote via a tiny helper (`mradapter.m`) so play/pause state is the real state, not a guess.
+
+## Screenshots
+
+| Calendar | Stats |
+|---|---|
+| ![Calendar](docs/calendar.png) | ![Stats](docs/stats.png) |
+
+![Settings](docs/settings.png)
 
 ## Install (prebuilt)
 
