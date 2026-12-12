@@ -1,0 +1,5 @@
+NotchBar.app/
+build.log
+debug.txt
+.DS_Store
+dist/
